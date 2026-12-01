@@ -18,7 +18,6 @@ setup "fish"     ~/.config/fish/config.fish                  fish/config.fish
 setup "prompt"   ~/.config/fish/functions/fish_prompt.fish   fish/fish_prompt.fish
 setup "greeting" ~/.config/fish/functions/fish_greeting.fish fish/fish_greeting.fish
 setup "git"      ~/.gitconfig                                git/gitconfig
-setup "kitty"    ~/.config/kitty                             kitty
 setup "lazygit"  ~/.config/lazygit                           lazygit
 setup "nvim"     ~/.config/nvim                              nvim
 setup "tmux"     ~/.config/tmux/tmux.conf                    tmux/tmux.conf
