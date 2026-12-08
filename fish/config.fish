@@ -21,3 +21,7 @@ set -gx EZA_CONFIG_DIR "$HOME/.config/eza"
 
 # Zoxide(z) Setup
 zoxide init fish | source
+
+# Disable terminal title
+function fish_title
+end
